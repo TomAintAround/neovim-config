@@ -187,6 +187,9 @@ return {
 				end
 			end
 			require("conform").setup(conformSetup)
+			vim.keymap.set("n", "<leader>cf", function()
+				require("conform").format()
+			end, { desc = "Format file" })
 
 			require("fidget").setup({})
 		end,
