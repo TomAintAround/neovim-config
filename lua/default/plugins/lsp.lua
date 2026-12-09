@@ -64,7 +64,6 @@ return {
 				{
 					extensions = { "fish" },
 					lsp = "fish_lsp",
-					lspExec = "fish-lsp",
 				},
 				{
 					extensions = { "html" },
