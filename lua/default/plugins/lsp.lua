@@ -62,6 +62,11 @@ return {
 					formatters = { "prettierd" },
 				},
 				{
+					extensions = { "Dockerfile" },
+					lsp = "docker_language_server",
+					formatters = { "dockerfmt" },
+				},
+				{
 					extensions = { "fish" },
 					lsp = "fish_lsp",
 				},
