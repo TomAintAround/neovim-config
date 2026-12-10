@@ -5,6 +5,13 @@ return {
 		dependencies = { "rafamadriz/friendly-snippets" },
 		version = "1.*",
 		opts = {
+			sources = {
+				default = { "lsp", "buffer" },
+				per_filetype = {
+					opencode_ask = { "lsp", "buffer" },
+				},
+				providers = { lsp = { fallbacks = {} } },
+			},
 			keymap = {
 				["<C-u>"] = { "scroll_documentation_up", "fallback" },
 				["<C-d>"] = { "scroll_documentation_down", "fallback" },
