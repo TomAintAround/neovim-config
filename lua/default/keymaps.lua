@@ -16,6 +16,7 @@ local keymaps = {
 
 	{ "v", "<leader>p", [["_dP]] },
 	{ { "n", "v" }, "<leader>d", "\"_d" },
+	{ { "n", "v" }, "<leader>c", "\"_c" },
 
 	{ "v", "K", ":m '<-2<CR>gv=gv" },
 	{ "v", "J", ":m '>+1<CR>gv=gv" },
